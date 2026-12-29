@@ -1,0 +1,22 @@
+# Official repo packages, one per line
+hyprland
+linux-zen-headers
+fish
+eza
+starship
+kitty
+uwsm
+quickshell
+btop
+fuzzel
+pipewire-jack
+qt6-multimedia-ffmpeg
+dolphin
+cliphist
+wl-clipboard
+grim
+slurp
+swappy
+hyprshot
+hyprpaper
+ark

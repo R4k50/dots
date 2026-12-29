@@ -1,0 +1,7 @@
+pipewire
+pipewire-pulse
+pipewire-audio
+wireplumber
+pavucontrol-qt
+playerctl
+alsa-utils

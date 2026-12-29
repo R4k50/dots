@@ -1,0 +1,4 @@
+# AUR packages, one per line. -bin = prebuilt, no long compile
+zen-browser-bin
+google-chrome
+vscodium-bin
