@@ -50,6 +50,7 @@ for list in packages audio-packages bluetooth-packages aur-packages fonts; do
     if (( ${#pkgs[@]} )); then check_pkgs "$list.txt" "${pkgs[@]}"; fi
 done
 check_pkgs "login screen" greetd greetd-tuigreet
+check_pkgs "chat and music" discord spotify-launcher
 
 section "Services"
 check_unit system greetd.service

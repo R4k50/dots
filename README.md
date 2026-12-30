@@ -3,6 +3,7 @@
     ./install/install.sh --dry-run   # preview, changes nothing
     ./install/install.sh             # real run
     ./install/check.sh               # verify the result, changes nothing
+    ./overwrite.sh                   # copy ~/.config into this folder
 
 Keys: up/down (or j/k) move, space select, a all/none, enter run, q quit.
 

@@ -29,6 +29,8 @@ STEPS=(
     "zen-browser|20-aur-packages.sh|zen-browser-bin"
     "google-chrome|20-aur-packages.sh|google-chrome"
     "vscodium|20-aur-packages.sh|vscodium-bin"
+    "discord|21-discord.sh|"
+    "spotify (spotify-launcher)|22-spotify.sh|"
     "fonts + fc-cache|25-fonts.sh|"
     "config files into ~/.config|30-dotfiles.sh|"
     "NVIDIA driver + mkinitcpio|35-nvidia.sh|"
